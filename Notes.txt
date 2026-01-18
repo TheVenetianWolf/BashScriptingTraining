@@ -1,0 +1,30 @@
+The mindset that makes Bash click
+
+Bash is not about elegance.
+It is about composability.
+
+Each command should do one thing well.
+Scripts glue them together.
+Automation removes human repetition.
+Security scripting watches for things humans forget to watch.
+
+Once you stop trying to make Bash “pretty” and start making it predictable, it becomes one of the most dangerous tools you can wield in Linux.
+
+Bash is a language of pipes and redirection.
+It is a language of files and streams.
+It is a language of processes and signals.
+It is a language of text manipulation.
+It is a language of automation.
+
+Bash is not a general-purpose programming language.
+It is a glue language.
+It is a scripting language.
+It is a command language.   
+
+When you embrace its strengths and accept its limitations, Bash becomes a powerful ally in your Linux toolkit.
+
+Bash is not about writing beautiful code.
+It is about writing code that works.
+Code that is maintainable.
+Code that is understandable.
+Code that can be shared and reused. 
